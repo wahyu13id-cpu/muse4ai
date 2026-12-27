@@ -1,56 +1,58 @@
 <div align="center">
 
-<img src="docs/assets/2.0/banner.en.jpg" alt="Muse4AI — One founder. An entire AI workforce." width="100%" />
+<img src="docs/assets/2.0/banner.en.jpg" alt="Muse4AI — Satu founder. Satu tim AI utuh." width="100%" />
 
 # Muse4AI
 
-### One founder. An entire AI workforce.
+### Satu founder. Satu tim AI utuh.
 
-Muse4AI is a free, open-source desktop app that turns each of your Muse accounts into a named AI employee with its own identity, memory and skills — and lets Claude, ChatGPT, Cursor or any MCP or REST agent brief and manage them.
+Muse4AI adalah aplikasi desktop gratis dan open-source yang mengubah setiap akun Muse kamu menjadi seorang karyawan AI bernama — dengan identitas, memori, dan skill-nya sendiri — dan membiarkan Claude, ChatGPT, Cursor, atau agen MCP / REST lainnya memberi tugas dan mengelolanya.
 
 [**Website**](https://muse4ai.andrewbabo.com) ·
-[**AI workforce**](https://muse4ai.andrewbabo.com/workforce) ·
-[**Download**](https://muse4ai.andrewbabo.com/download) ·
-[**Guide**](https://muse4ai.andrewbabo.com/docs) ·
-[**For agents**](https://muse4ai.andrewbabo.com/agents) ·
+[**Tim AI**](https://muse4ai.andrewbabo.com/workforce) ·
+[**Unduh**](https://muse4ai.andrewbabo.com/download) ·
+[**Panduan**](https://muse4ai.andrewbabo.com/docs) ·
+[**Untuk agen**](https://muse4ai.andrewbabo.com/agents) ·
 [Changelog](CHANGELOG.md) ·
 [Tiếng Việt](docs/README-vi.md) ·
 [简体中文](https://muse4ai.andrewbabo.com/zh/docs) ·
 [日本語](docs/README-ja.md)
 
-![license MIT](https://img.shields.io/badge/license-MIT-2D664D?style=flat-square)
-![version 2.1.1-beta.4 · public beta](https://img.shields.io/badge/version-2.1.1--beta.4%20%C2%B7%20public%20beta-B4762B?style=flat-square)
+![lisensi MIT](https://img.shields.io/badge/license-MIT-2D664D?style=flat-square)
+![versi 2.1.1-beta.4 · beta publik](https://img.shields.io/badge/version-2.1.1--beta.4%20%C2%B7%20public%20beta-B4762B?style=flat-square)
 ![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%2F%2011-1A50D7?style=flat-square)
-![Linux x64 experimental](https://img.shields.io/badge/Linux%20x64-experimental-5F5A52?style=flat-square)
-![macOS arm64 experimental](https://img.shields.io/badge/macOS%20arm64-experimental-5F5A52?style=flat-square)
-![tests 1,334](https://img.shields.io/badge/tests-1%2C334-2D664D?style=flat-square)
+![Linux x64 eksperimental](https://img.shields.io/badge/Linux%20x64-experimental-5F5A52?style=flat-square)
+![macOS arm64 eksperimental](https://img.shields.io/badge/macOS%20arm64-experimental-5F5A52?style=flat-square)
+![tes 1.334](https://img.shields.io/badge/tests-1%2C334-2D664D?style=flat-square)
 
 </div>
 
-> Muse4AI 2.0 is in public beta. Windows is tested with real Muse; the Linux and macOS builds are experimental. Independent research project, not affiliated with Meta or Muse. It works with your own Muse account, and following Muse's terms is your responsibility. Not for commercial use.
+> Muse4AI 2.0 sedang dalam beta publik. Windows sudah diuji dengan Muse asli; build Linux dan macOS masih eksperimental. Ini adalah proyek riset independen, tidak berafiliasi dengan Meta atau Muse. Aplikasi ini bekerja dengan akun Muse kamu sendiri, dan mematuhi ketentuan Muse adalah tanggung jawab kamu. Bukan untuk penggunaan komersial.
 
 **2.1.1-beta.4:** [GitHub EXE · ZIP · Linux · macOS](https://github.com/andrew-babo/muse4ai/releases/tag/v2.1.1-beta.4).
 
-### Muse Video 2 & Image 2. Your agent, same workflow.
+> **Catatan repo ini:** Repositori ini dibuat dari kode sumber [andrew-babo/muse4ai](https://github.com/andrew-babo/muse4ai). README ini ditulis ulang dalam Bahasa Indonesia oleh pemilik repo ini. Kode, lisensi, dan kredit pembuat aslinya tetap dipertahankan — lihat bagian [Lisensi](#lisensi).
 
-Muse is taking a new creative step. Muse4AI connects your agent to Muse through your own account — including Muse Video 2 and Muse Image 2 when available to you. Brief your agent, keep working, get the files back.
+### Muse Video 2 & Image 2. Agen kamu, alur kerja yang sama.
 
-Meta announces clips up to 30 seconds with synchronized audio in Muse Video 2. Availability and actual duration depend on your Muse account and request; Muse4AI does not select the model or guarantee 30 seconds. Earlier Muse4AI samples were 8–10 seconds.
+Muse mengambil langkah kreatif baru. Muse4AI menghubungkan agen kamu ke Muse melalui akun kamu sendiri — termasuk Muse Video 2 dan Muse Image 2 saat tersedia untuk kamu. Beri tugas ke agen, lanjutkan pekerjaanmu, dan terima kembali hasilnya dalam bentuk file.
 
-[What’s new in Muse — Meta’s announcement](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/).
+Meta mengumumkan klip hingga 30 detik dengan audio tersinkron di Muse Video 2. Ketersediaan dan durasi sebenarnya bergantung pada akun Muse dan permintaan kamu; Muse4AI tidak memilih model dan tidak menjamin 30 detik. Sampel Muse4AI sebelumnya berdurasi 8–10 detik.
 
-## One task, start to finish
+[Yang baru di Muse — pengumuman Meta](https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/).
 
-<img src="docs/assets/2.0/demo-assign-task.en.gif" alt="Four real screenshots of Muse4AI: the team, assigning a task to Scriptwriter, the task list with codes, the answer inside the task" width="100%" />
+## Satu tugas, dari awal sampai selesai
 
-You brief an employee by name, in plain words. The work becomes a task with a code such as `V-0012`; the employee answers with its own identity, memory and skills, and the answer and its files are saved with the task on your computer.
+<img src="docs/assets/2.0/demo-assign-task.en.gif" alt="Empat tangkapan layar asli Muse4AI: tim, memberi tugas ke Scriptwriter, daftar tugas dengan kode, dan jawaban di dalam tugas" width="100%" />
 
-## Quick start
+Kamu memberi tugas ke seorang karyawan dengan menyebut namanya, dalam bahasa sehari-hari. Pekerjaan itu menjadi sebuah tugas dengan kode seperti `V-0012`; karyawan menjawab dengan identitas, memori, dan skill-nya sendiri, dan jawaban beserta file-nya disimpan bersama tugas di komputermu.
 
-1. **Install.** Windows 10 / 11: run the installer from the [download page](https://muse4ai.andrewbabo.com/download). Unsigned: **More info → Run anyway** (SHA-256 on download page). Linux x64 and macOS (Apple silicon), experimental: archives on the same page — [Linux](https://muse4ai.andrewbabo.com/docs/install-linux) · [macOS](https://muse4ai.andrewbabo.com/docs/install-macos).
-2. **Add a Muse account.** Open **Accounts → Add account** and sign in to Muse in the window that opens. [Step by step](https://muse4ai.andrewbabo.com/docs/add-muse-account).
-3. **Create an employee.** Open **Employees → Create employee**, pick that account and a handle such as `@scriptwriter`. [Muse employees](https://muse4ai.andrewbabo.com/docs/employees).
-4. **Connect your agent.** Open **Settings → API & agent**. Point an MCP agent at the address below and approve it with the 6-digit code it shows, or create an API key (`msk_…`). [Setup for each agent](https://muse4ai.andrewbabo.com/agents).
+## Mulai cepat
+
+1. **Instal.** Windows 10 / 11: jalankan installer dari [halaman unduhan](https://muse4ai.andrewbabo.com/download). Belum ditandatangani: **More info → Run anyway** (SHA-256 ada di halaman unduhan). Linux x64 dan macOS (Apple silicon), eksperimental: arsip ada di halaman yang sama — [Linux](https://muse4ai.andrewbabo.com/docs/install-linux) · [macOS](https://muse4ai.andrewbabo.com/docs/install-macos).
+2. **Tambahkan akun Muse.** Buka **Accounts → Add account** lalu masuk ke Muse di jendela yang terbuka. [Langkah demi langkah](https://muse4ai.andrewbabo.com/docs/add-muse-account).
+3. **Buat karyawan.** Buka **Employees → Create employee**, pilih akun itu dan sebuah handle seperti `@scriptwriter`. [Karyawan Muse](https://muse4ai.andrewbabo.com/docs/employees).
+4. **Hubungkan agen kamu.** Buka **Settings → API & agent**. Arahkan agen MCP ke alamat di bawah ini dan setujui dengan kode 6 digit yang ditampilkan, atau buat API key (`msk_…`). [Pengaturan untuk setiap agen](https://muse4ai.andrewbabo.com/agents).
 
 ```json
 {
@@ -62,193 +64,193 @@ You brief an employee by name, in plain words. The work becomes a task with a co
 }
 ```
 
-5. **Assign the first task.**
+5. **Beri tugas pertama.**
 
 ```bash
-# from a terminal or a script
+# dari terminal atau skrip
 muse4ai login
 muse4ai assign scriptwriter "Write three opening lines for the launch video" --request-id launch-01 --wait
 ```
 
 ```text
-# or in plain words, to an agent connected over MCP
+# atau dalam bahasa sehari-hari, ke agen yang terhubung lewat MCP
 Ask @scriptwriter for three opening lines for the launch video, wait for the answer, then show it to me with the task code.
 ```
 
-## What is a Muse4AI employee?
+## Apa itu karyawan Muse4AI?
 
-A Muse4AI employee is a lasting profile — identity, soul, memory and skills, kept as files you can read and edit — that works on one of your Muse accounts at a time.
+Karyawan Muse4AI adalah profil yang bertahan lama — identitas, soul, memori, dan skill, disimpan sebagai file yang bisa kamu baca dan edit — yang bekerja pada satu akun Muse kamu dalam satu waktu.
 
-<img src="docs/assets/2.0/employee-profile.en.jpg" alt="What an employee's profile holds: Soul, Identity, Memory, Skills and Backups" width="100%" />
+<img src="docs/assets/2.0/employee-profile.en.jpg" alt="Apa yang dimiliki profil karyawan: Soul, Identity, Memory, Skills, dan Backups" width="100%" />
 
-| Part | Lives in | What it is |
+| Bagian | Tersimpan di | Isinya |
 | --- | --- | --- |
-| Identity | `IDENTITY.md` | Who it is and the job you gave it |
-| Soul | `SOUL.md` | How it speaks and what it cares about |
-| Memory | `MEMORY.md` · `memory/` | What it has learned about you and your work |
-| Skills | `skills/` | How-tos you add, reused on every task |
-| Backups | your computer | The 30 latest snapshots; restore any or export a ZIP |
+| Identity | `IDENTITY.md` | Siapa dia dan pekerjaan yang kamu berikan |
+| Soul | `SOUL.md` | Cara dia berbicara dan apa yang dia pedulikan |
+| Memory | `MEMORY.md` · `memory/` | Apa yang dia pelajari tentang kamu dan pekerjaanmu |
+| Skills | `skills/` | Panduan cara kerja yang kamu tambahkan, dipakai lagi di setiap tugas |
+| Backups | komputermu | 30 snapshot terbaru; pulihkan yang mana saja atau ekspor sebagai ZIP |
 
-One employee uses one Muse account at a time, and one account works for at most one employee. Your team is as large as the Muse accounts you own.
+Satu karyawan memakai satu akun Muse dalam satu waktu, dan satu akun bekerja untuk paling banyak satu karyawan. Tim kamu sebesar jumlah akun Muse yang kamu miliki.
 
-## Change the account. Keep the employee.
+## Ganti akun. Karyawan tetap.
 
-An AI employee should not disappear because one account did.
+Seorang karyawan AI tidak boleh hilang hanya karena satu akun bermasalah.
 
-<img src="docs/assets/2.0/keep-the-employee.en.jpg" alt="A Muse4AI mascot carrying its notebooks across a small bridge from one little house to another" width="100%" />
+<img src="docs/assets/2.0/keep-the-employee.en.jpg" alt="Maskot Muse4AI membawa buku catatannya melintasi jembatan kecil dari satu rumah kecil ke rumah lainnya" width="100%" />
 
-| ✅ Goes with the employee | ➖ Stays with the old account |
+| ✅ Ikut bersama karyawan | ➖ Tetap di akun lama |
 | --- | --- |
-| Identity, Soul and the other home files | Old Muse conversations — a follow-up starts a new conversation with a short summary |
-| Memory — MEMORY.md and everything under memory/ | The sign-in and the account's connections to other services |
-| The skills you added | The account's own settings files — backed up, never written to another account |
-| Its handle, task codes and task history in Muse4AI | The usage limit — every Muse account keeps its own, set by Muse |
-| Every backup already on your computer |  |
+| Identity, Soul, dan file home lainnya | Percakapan Muse lama — tindak lanjut memulai percakapan baru dengan ringkasan singkat |
+| Memory — MEMORY.md dan semua yang ada di bawah memory/ | Proses masuk dan koneksi akun ke layanan lain |
+| Skill yang kamu tambahkan | File pengaturan akun itu sendiri — dicadangkan, tidak pernah ditulis ke akun lain |
+| Handle, kode tugas, dan riwayat tugas di Muse4AI | Batas penggunaan — setiap akun Muse tetap punya batasnya sendiri, yang ditetapkan oleh Muse |
+| Setiap backup yang sudah ada di komputermu |  |
 
-<img src="docs/assets/2.0/demo-switch-account.en.gif" alt="Three real screenshots: Scriptwriter on Account A, the switch dialog with its preview, the same employee on Account B with the change in its history" width="100%" />
+<img src="docs/assets/2.0/demo-switch-account.en.gif" alt="Tiga tangkapan layar asli: Scriptwriter di Akun A, dialog ganti akun dengan pratinjaunya, karyawan yang sama di Akun B dengan perubahan di riwayatnya" width="100%" />
 
-> Switching accounts adds no usage and is not a way around Muse's limits. Use only accounts that are yours, and follow Muse's terms.
+> Mengganti akun tidak menambah penggunaan dan bukan cara untuk mengakali batas Muse. Gunakan hanya akun yang memang milikmu, dan ikuti ketentuan Muse.
+>
+> [Cara kerja pergantian akun, langkah demi langkah →](https://muse4ai.andrewbabo.com/docs/switch-account)
 
-[How switching works, step by step →](https://muse4ai.andrewbabo.com/docs/switch-account)
+## Cara semuanya terhubung
 
-## How it fits together
-
-<img src="docs/assets/2.0/one-person-company.en.jpg" alt="You ask your agent in plain words; the agent reaches Muse4AI on your computer over MCP, REST or the command line; Muse4AI briefs each employee on its own Muse account; results come back with a task code" width="100%" />
+<img src="docs/assets/2.0/one-person-company.en.jpg" alt="Kamu bertanya ke agenmu dengan bahasa sehari-hari; agen menjangkau Muse4AI di komputermu lewat MCP, REST, atau baris perintah; Muse4AI memberi tugas ke setiap karyawan di akun Muse-nya masing-masing; hasil kembali dengan kode tugas" width="100%" />
 
 ```text
-  You ──▶ your agent (Claude · ChatGPT · Cursor · Codex · n8n · a script)
-                 │   MCP · REST · CLI          asks in plain words
+  Kamu ──▶ agen kamu (Claude · ChatGPT · Cursor · Codex · n8n · skrip)
+                 │   MCP · REST · CLI          bertanya dengan bahasa sehari-hari
                  ▼
-        ┌───────────────────────────┐   profiles, tasks, backups, library,
-        │  Muse4AI on your computer │   keys and history stay on your disk
+        ┌───────────────────────────┐   profil, tugas, backup, library,
+        │  Muse4AI di komputermu    │   kunci, dan riwayat tetap di disk kamu
         └───────────────────────────┘
-           │            │            │      one employee ↔ one of your Muse accounts
+           │            │            │      satu karyawan ↔ satu akun Muse kamu
      @scriptwriter   @designer   @researcher
            └────────────┴────────────┘
                  ▼
-               Muse  (does the thinking, under each account's own limit)
+               Muse  (yang berpikir, di bawah batas masing-masing akun)
 ```
 
-Nothing is relayed through a server we run, and there is no Muse4AI account and no telemetry — the only call to our site checks for a new version. The app talks to Muse from your machine with your own signed-in session and keeps its data in `%APPDATA%\MuseStudio` (Windows), `~/.config/MuseStudio` (Linux) or `~/Library/Application Support/MuseStudio` (macOS). Muse, and the company behind your agent, still process what you send them.
+Tidak ada yang diteruskan lewat server yang kami jalankan, tidak ada akun Muse4AI, dan tidak ada telemetri — satu-satunya panggilan ke situs kami adalah untuk memeriksa versi baru. Aplikasi ini berbicara dengan Muse dari mesinmu dengan sesi masuk kamu sendiri dan menyimpan datanya di `%APPDATA%\MuseStudio` (Windows), `~/.config/MuseStudio` (Linux), atau `~/Library/Application Support/MuseStudio` (macOS). Muse, dan perusahaan di balik agen kamu, tetap memproses apa yang kamu kirimkan ke mereka.
 
-## What your agent can do
+## Apa yang bisa dilakukan agen kamu
 
-Every agent gets its own key or its own connection, and you choose what it may do. A key that only assigns tasks sees just the tasks it assigned.
+Setiap agen mendapatkan kuncinya sendiri atau koneksinya sendiri, dan kamu yang memilih apa yang boleh mereka lakukan. Kunci yang hanya boleh memberi tugas hanya bisa melihat tugas yang dia berikan.
 
-Three ways in: [MCP](https://muse4ai.andrewbabo.com/docs/mcp-tools) with 33 tools, [REST](https://muse4ai.andrewbabo.com/docs/employee-api) under `/v1` with an OpenAPI file, and the [`muse4ai` command line](https://muse4ai.andrewbabo.com/docs/cli) with 19 commands.
+Tiga cara masuk: [MCP](https://muse4ai.andrewbabo.com/docs/mcp-tools) dengan 33 tool, [REST](https://muse4ai.andrewbabo.com/docs/employee-api) di bawah `/v1` dengan file OpenAPI, dan [baris perintah `muse4ai`](https://muse4ai.andrewbabo.com/docs/cli) dengan 19 perintah.
 
-Permissions build on each other: `read` (See status only) → `generate` (Create and cancel) → `staff` (Manage employees). Give `staff` only to tools you trust as yourself.
+Izin saling bertingkat: `read` (hanya melihat status) → `generate` (membuat dan membatalkan) → `staff` (mengelola karyawan). Berikan `staff` hanya ke tool yang kamu percaya seperti dirimu sendiri.
 
-| To do this | MCP | REST | `muse4ai` |
+| Untuk melakukan ini | MCP | REST | `muse4ai` |
 | --- | --- | --- | --- |
-| See the team | `employee_list` | `GET /v1/employees` | `employees` |
-| Assign a task | `task_create` | `POST /v1/tasks` | `assign` |
-| Wait for the answer | `task_wait` | `GET /v1/tasks/{code}/wait` | `wait` |
-| Send a follow-up | `task_reply` | `POST /v1/tasks/{code}/messages` | `reply` |
-| Switch the account | `employee_set_account` | `POST /v1/employees/{ref}/account` | `swap` |
-| Make a picture or video | `muse_generate` | `POST /v1/jobs` | — |
+| Melihat tim | `employee_list` | `GET /v1/employees` | `employees` |
+| Memberi tugas | `task_create` | `POST /v1/tasks` | `assign` |
+| Menunggu jawaban | `task_wait` | `GET /v1/tasks/{code}/wait` | `wait` |
+| Mengirim tindak lanjut | `task_reply` | `POST /v1/tasks/{code}/messages` | `reply` |
+| Mengganti akun | `employee_set_account` | `POST /v1/employees/{ref}/account` | `swap` |
+| Membuat gambar atau video | `muse_generate` | `POST /v1/jobs` | — |
 
-For machines: `GET /v1/openapi.json` on the running app, [llms.txt](https://muse4ai.andrewbabo.com/llms.txt) and the Skill in `agent-kit/`.
+Untuk mesin: `GET /v1/openapi.json` di aplikasi yang sedang berjalan, [llms.txt](https://muse4ai.andrewbabo.com/llms.txt), dan Skill di `agent-kit/`.
 
-## Teams you can build
+## Tim yang bisa kamu bangun
 
-<img src="docs/assets/2.0/teams.en.jpg" alt="Five example teams — marketing, sales, engineering, creative studio, research and operations — and a card for a team of your own" width="100%" />
+<img src="docs/assets/2.0/teams.en.jpg" alt="Lima contoh tim — pemasaran, penjualan, teknik, studio kreatif, riset dan operasional — dan kartu untuk tim buatanmu sendiri" width="100%" />
 
-A department here is simply how you name and group your employees — Muse4AI has no built-in org chart, and employees do not hand work to each other. Your agent, or you, is the manager.
+Departemen di sini hanyalah cara kamu memberi nama dan mengelompokkan karyawan — Muse4AI tidak punya bagan organisasi bawaan, dan karyawan tidak saling menyerahkan pekerjaan. Agen kamu, atau kamu sendiri, adalah manajernya.
 
-| Team | Example roles |
+| Tim | Contoh peran |
 | --- | --- |
-| AI marketing department | `@strategist` `@social-writer` `@seo` |
-| AI sales department | `@lead-research` `@outreach` `@sales-report` |
-| AI engineering department | `@architect` `@qa` `@docs-writer` |
-| AI creative studio | `@creative-director` `@storyboard` `@scriptwriter` |
-| AI research & operations department | `@research-analyst` `@ops-assistant` `@knowledge` |
+| Departemen AI pemasaran | `@strategist` `@social-writer` `@seo` |
+| Departemen AI penjualan | `@lead-research` `@outreach` `@sales-report` |
+| Departemen AI teknik | `@architect` `@qa` `@docs-writer` |
+| Studio kreatif AI | `@creative-director` `@storyboard` `@scriptwriter` |
+| Departemen AI riset & operasional | `@research-analyst` `@ops-assistant` `@knowledge` |
 
-[The AI workforce page](https://muse4ai.andrewbabo.com/workforce) has a brief for each team and what it needs from outside Muse4AI; see also [18 use cases](https://muse4ai.andrewbabo.com/use-cases).
+[Halaman tim AI](https://muse4ai.andrewbabo.com/workforce) berisi penjelasan singkat untuk setiap tim dan apa yang mereka butuhkan dari luar Muse4AI; lihat juga [18 kasus penggunaan](https://muse4ai.andrewbabo.com/use-cases).
 
-## Everything from 1.0 is still here
+## Semua dari 1.0 masih ada di sini
 
-2.0 adds a team on top of 1.0 and replaces nothing: Studio, the Queue, Batches, the Library on your disk, longer videos (up to 6 steps, about 60 seconds per chain), several Muse accounts with a proxy each, remote access through your own tunnel or domain, and `muse_generate` and `muse_chat` for agents. [All features →](https://muse4ai.andrewbabo.com/features)
+Versi 2.0 menambahkan tim di atas 1.0 dan tidak menggantikan apa pun: Studio, Queue, Batches, Library di disk kamu, video lebih panjang (sampai 6 langkah, sekitar 60 detik per rantai), beberapa akun Muse dengan proxy masing-masing, akses jarak jauh lewat tunnel atau domain kamu sendiri, serta `muse_generate` dan `muse_chat` untuk agen. [Semua fitur →](https://muse4ai.andrewbabo.com/features)
 
-## Screenshots
+## Tangkapan layar
 
 <table>
   <tr>
-    <td width="50%"><img src="content/shots/employees-team.en@1x.webp" alt="Employees — the team, each account, what it is doing, the last backup." width="100%" /></td>
-    <td width="50%"><img src="content/shots/employee-page.en@1x.webp" alt="An employee — Identity, Soul, Memory and skills you can open and edit." width="100%" /></td>
+    <td width="50%"><img src="content/shots/employees-team.en@1x.webp" alt="Employees — tim, setiap akun, apa yang sedang dikerjakan, backup terakhir." width="100%" /></td>
+    <td width="50%"><img src="content/shots/employee-page.en@1x.webp" alt="Seorang karyawan — Identity, Soul, Memory, dan skill yang bisa kamu buka dan edit." width="100%" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Employees</b> — the team, each account, what it is doing, the last backup.</td>
-    <td align="center"><b>An employee</b> — Identity, Soul, Memory and skills you can open and edit.</td>
+    <td align="center"><b>Employees</b> — tim, setiap akun, apa yang sedang dikerjakan, backup terakhir.</td>
+    <td align="center"><b>Seorang karyawan</b> — Identity, Soul, Memory, dan skill yang bisa kamu buka dan edit.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="content/shots/task-detail.en@1x.webp" alt="A task — the request, the answer, the files, a follow-up box." width="100%" /></td>
-    <td width="50%"><img src="content/shots/settings-api-staff.en@1x.webp" alt="API &amp; agent — one key per agent, with the permission you choose." width="100%" /></td>
+    <td width="50%"><img src="content/shots/task-detail.en@1x.webp" alt="Sebuah tugas — permintaan, jawaban, file, dan kotak tindak lanjut." width="100%" /></td>
+    <td width="50%"><img src="content/shots/settings-api-staff.en@1x.webp" alt="API & agent — satu kunci per agen, dengan izin yang kamu pilih." width="100%" /></td>
   </tr>
   <tr>
-    <td align="center"><b>A task</b> — the request, the answer, the files, a follow-up box.</td>
-    <td align="center"><b>API &amp; agent</b> — one key per agent, with the permission you choose.</td>
+    <td align="center"><b>Sebuah tugas</b> — permintaan, jawaban, file, dan kotak tindak lanjut.</td>
+    <td align="center"><b>API & agent</b> — satu kunci per agen, dengan izin yang kamu pilih.</td>
   </tr>
 </table>
 
 <table>
   <tr>
-    <td width="50%"><img src="content/shots/studio-video.en@1x.webp" alt="Studio — write the prompt, attach references, run." width="100%" /></td>
-    <td width="50%"><img src="content/shots/queue-list.en@1x.webp" alt="Queue — live status, thumbnails, quick preview." width="100%" /></td>
+    <td width="50%"><img src="content/shots/studio-video.en@1x.webp" alt="Studio — tulis prompt, lampirkan referensi, jalankan." width="100%" /></td>
+    <td width="50%"><img src="content/shots/queue-list.en@1x.webp" alt="Queue — status langsung, thumbnail, pratinjau cepat." width="100%" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Studio</b> — write the prompt, attach references, run.</td>
-    <td align="center"><b>Queue</b> — live status, thumbnails, quick preview.</td>
+    <td align="center"><b>Studio</b> — tulis prompt, lampirkan referensi, jalankan.</td>
+    <td align="center"><b>Queue</b> — status langsung, thumbnail, pratinjau cepat.</td>
   </tr>
   <tr>
-    <td width="50%"><img src="content/shots/library-grid.en@1x.webp" alt="Library — everything you made, on your disk." width="100%" /></td>
-    <td width="50%"><img src="content/shots/batch-list.en@1x.webp" alt="Batches — many prompts in one go." width="100%" /></td>
+    <td width="50%"><img src="content/shots/library-grid.en@1x.webp" alt="Library — semua yang kamu buat, di disk kamu." width="100%" /></td>
+    <td width="50%"><img src="content/shots/batch-list.en@1x.webp" alt="Batches — banyak prompt sekaligus." width="100%" /></td>
   </tr>
   <tr>
-    <td align="center"><b>Library</b> — everything you made, on your disk.</td>
-    <td align="center"><b>Batches</b> — many prompts in one go.</td>
+    <td align="center"><b>Library</b> — semua yang kamu buat, di disk kamu.</td>
+    <td align="center"><b>Batches</b> — banyak prompt sekaligus.</td>
   </tr>
 </table>
 
-## What we measured
+## Apa yang kami ukur
 
-| | What | Conditions |
+|  | Apa | Kondisi |
 | --- | --- | --- |
-| **20** | tasks at once for one employee | On real Muse, one employee on one account: 20 of 20 finished after 31 seconds, with no answers mixed up (07/12/2026). |
-| **96–190 s** | to move an employee to another account | Two real account changes: 96 seconds with “Clean, then load”, 190 seconds with “Load on top”. The employee then answered who it was on the new account. |
+| **20** | tugas sekaligus untuk satu karyawan | Di Muse asli, satu karyawan pada satu akun: 20 dari 20 selesai setelah 31 detik, tanpa jawaban yang tertukar (07/12/2026). |
+| **96–190 dtk** | untuk memindahkan karyawan ke akun lain | Dua kali pergantian akun asli: 96 detik dengan “Clean, then load”, 190 detik dengan “Load on top”. Setelah itu karyawan menjawab siapa dirinya di akun baru. |
 
-## Limits, privacy and safety
+## Batasan, privasi, dan keamanan
 
-- Every turn of a task is one Muse answer and counts against that account's usage limit. Muse4AI changes no limit.
-- The app works while your computer is on and the app is open. Schedules and hand-offs between employees are your agent's job.
-- Answers are shown as Muse wrote them. Muse4AI does not check facts — verify anything that matters before you use it.
-- It drives *your* signed-in Muse session and can break when Muse changes its site.
+- Setiap giliran dalam sebuah tugas adalah satu jawaban Muse dan dihitung terhadap batas penggunaan akun itu. Muse4AI tidak mengubah batas apa pun.
+- Aplikasi bekerja selama komputermu menyala dan aplikasi terbuka. Jadwal dan serah terima antar karyawan adalah tugas agen kamu.
+- Jawaban ditampilkan seperti yang ditulis Muse. Muse4AI tidak memeriksa fakta — verifikasi apa pun yang penting sebelum kamu menggunakannya.
+- Aplikasi ini menggerakkan sesi Muse kamu yang sudah masuk, dan bisa rusak saat Muse mengubah situsnya.
 
 ## Roadmap
 
-Intentions, not promises; no dates.
+Niat, bukan janji; tanpa tanggal.
 
-- Sign-in to the real Muse tested on Linux and macOS, so those builds can leave “experimental”.
-- A code-signed Windows installer and a notarized macOS app.
+- Masuk ke Muse asli yang sudah diuji di Linux dan macOS, supaya build itu bisa keluar dari label “eksperimental”.
+- Installer Windows yang ditandatangani kode dan aplikasi macOS yang dinotarisasi.
 
-## Build it yourself
+## Bangun sendiri
 
 ```bash
-cd desktop            # Node.js 22+, no native modules
+cd desktop            # Node.js 22+, tanpa modul native
 npm install
-npm test              # 1,334 tests
+npm test              # 1.334 tes
 npm run build && npm start
-npm run package:win   # Windows ZIP + installer inputs
-npm run package:linux # Linux x64 tar.gz (experimental)
-npm run package:mac   # macOS arm64 zip (experimental, on a Mac)
+npm run package:win   # ZIP Windows + input installer
+npm run package:linux # tar.gz Linux x64 (eksperimental)
+npm run package:mac   # zip macOS arm64 (eksperimental, di Mac)
 ```
 
-On every push and every Monday, GitHub Actions re-runs the tests, a type check and dependency and secret scans, and checks the announced installer against its published SHA-256.
+Di setiap push dan setiap Senin, GitHub Actions menjalankan ulang tes, pemeriksaan tipe, pemindaian dependensi dan secret, serta memeriksa installer yang diumumkan terhadap SHA-256 yang dipublikasikan.
 
-## Community
+## Komunitas
 
-Bugs and ideas: [open an issue](https://github.com/andrew-babo/muse4ai/issues/new/choose) in English or Vietnamese. To help: [CONTRIBUTING.md](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md). Security reports, privately: [SECURITY.md](SECURITY.md).
+Bug dan ide: [buka issue](https://github.com/andrew-babo/muse4ai/issues/new/choose) dalam Bahasa Inggris atau Vietnam. Untuk membantu: [CONTRIBUTING.md](CONTRIBUTING.md) · [Code of Conduct](CODE_OF_CONDUCT.md). Laporan keamanan, secara pribadi: [SECURITY.md](SECURITY.md).
 
-## License
+## Lisensi
 
-[MIT](LICENSE) © 2026 Andrew Babo. Third-party notices: `desktop/LICENSES/`. “Meta” and “Muse” are trademarks of their owners. Mascots are AI-generated illustrations; screenshots are the real app with test data — [sources](docs/assets/2.0/README.md).
+[MIT](LICENSE) © 2026 Andrew Babo. Pemberitahuan pihak ketiga: `desktop/LICENSES/`. “Meta” dan “Muse” adalah merek dagang pemiliknya. Maskot adalah ilustrasi yang dibuat AI; tangkapan layar adalah aplikasi asli dengan data uji — [sumber](docs/assets/2.0/README.md).
